@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\bin\Debug\net9.0\KarakterApp.exe
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\bin\Debug\net9.0\KarakterApp.deps.json
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\bin\Debug\net9.0\KarakterApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\bin\Debug\net9.0\KarakterApp.dll
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\bin\Debug\net9.0\KarakterApp.pdb
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.dll
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\refint\KarakterApp.dll
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.pdb
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\KarakterApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\karakter-tersten-yazdirma\KarakterApp\obj\Debug\net9.0\ref\KarakterApp.dll
